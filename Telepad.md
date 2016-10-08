@@ -11,6 +11,7 @@ Name it
 
 and maybe even color it by using any dye !  
 _(feet will always be colored first, then the arrows)_  
+_(dyes can be removed by using a bucket of water on the pad)_
 ![colorme](http://i.imgur.com/p1BAf3T.png)  
 
 If you then proceed to stand on the telepad, an interface will appear shortly after.  
