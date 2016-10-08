@@ -1,4 +1,4 @@
-![]()
+![](http://i.imgur.com/7Eis9ht.png)
 # Telepads : Taking teleportation to a whole new level  
 
 Ever wanted to get somewhere real quick ?  
