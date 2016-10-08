@@ -1,0 +1,5 @@
+[Home](https://github.com/ArtixAllMighty/Telepads2016/wiki)
+* [All about Telepads](https://github.com/ArtixAllMighty/Telepads2016/wiki/Telepad)
+* [Removing a Telepad](https://github.com/ArtixAllMighty/Telepads2016/wiki/Removal)
+* [Transmitter Upgrade](https://github.com/ArtixAllMighty/Telepads2016/wiki/Transmitter)
+* [Multiplayer Tips](https://github.com/ArtixAllMighty/Telepads2016/wiki/Multiplayer)
