@@ -3,3 +3,4 @@
 * [Removing a Telepad](https://github.com/ArtixAllMighty/Telepads2016/wiki/Removal)
 * [Transmitter Upgrade](https://github.com/ArtixAllMighty/Telepads2016/wiki/Transmitter)
 * [Multiplayer Tips](https://github.com/ArtixAllMighty/Telepads2016/wiki/Multiplayer)
+* [Dowloads](https://github.com/ArtixAllMighty/Telepads2016/wiki/Download)
