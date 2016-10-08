@@ -11,3 +11,9 @@ Telepads allows you to travel over dimension, back and forth.
 Find out how by navigating trough the menu in the sidebar,  
 or start exploring here :  
 
+[Home](https://github.com/ArtixAllMighty/Telepads2016/wiki)
+* [All about Telepads](https://github.com/ArtixAllMighty/Telepads2016/wiki/Telepad)
+* [Removing a Telepad](https://github.com/ArtixAllMighty/Telepads2016/wiki/Removal)
+* [Transmitter Upgrade](https://github.com/ArtixAllMighty/Telepads2016/wiki/Transmitter)
+* [Multiplayer Tips](https://github.com/ArtixAllMighty/Telepads2016/wiki/Multiplayer)
+* [Downloads](https://github.com/ArtixAllMighty/Telepads2016/wiki/Downloads)
