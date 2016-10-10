@@ -7,9 +7,8 @@ By doing this, you will support the original creator (me) for his hard work on t
 
 ## Latest Download
 
-1.10.2 [Download](http://adf.ly/1efTXg) version 1.0.0.0 _(requires [SubLib](https://github.com/ArtixAllMighty/SubLib/wiki))_
+all downloads available on the curse forge page :  
+https://minecraft.curseforge.com/projects/telepad
 
 ## Older Downloads  
-
-## CurseForge
-Or visit [curse forge](https://minecraft.curseforge.com/projects/telepad) to bypass the adf.ly link, and support me by downloading it addfree over there !
+1.10.2 [Download](http://adf.ly/1efTXg) version 1.0.0.0 _(requires [SubLib](https://github.com/ArtixAllMighty/SubLib/wiki))_  
