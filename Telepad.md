@@ -3,6 +3,7 @@
 The only way of getting a Telepad is by crafting it :  
 
 ![craftingrecipe](http://i.imgur.com/mfloOYk.png)  
+/!\ the recipe in 1.12 is made with ingots. this might change in a futur update or can be altered in the recipe json if desired
 
 You can then proceed to place it down...  
 
