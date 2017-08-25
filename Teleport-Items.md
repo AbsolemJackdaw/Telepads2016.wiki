@@ -31,3 +31,7 @@ This was added because I'm lazy myself, and would have loved to rejoin my telepa
 ##  
 
 These items are open to suggestions and balance. post an issue in the issue tracker titles appropriatly 'suggestion for bead items'. 
+
+##
+
+### Since 1.12 - 1.0.2.3 these Items can be deactivated in the config file (the necklace recipe can be deleted. it's a json file located in the .jar file somwehre in ressources, recipe folder)
