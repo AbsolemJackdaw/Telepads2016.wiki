@@ -5,7 +5,7 @@ If you have already registered said telepad, it will notify you.
 ![](http://i.imgur.com/CVJzX4z.png)  
 
 
-Would you wish your friends, or other people, from not teleporting to a certain telepad, you can craft a Toggler Upgrade  
+Would you wish your friends, or other people, to stop teleporting to a certain telepad, you can craft a Toggler Upgrade  
 ![toggler](http://i.imgur.com/LxoyHuL.png)  
 ![inactive](http://i.imgur.com/GunGxbo.png)  
 ![active](http://i.imgur.com/NDgWs6F.png)  
