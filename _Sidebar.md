@@ -4,4 +4,5 @@
 * [Transmitter Upgrade](https://github.com/ArtixAllMighty/Telepads2016/wiki/Transmitter)
 * [Multiplayer Tips](https://github.com/ArtixAllMighty/Telepads2016/wiki/Multiplayer)
 * [Downloads](https://github.com/ArtixAllMighty/Telepads2016/wiki/Download)  
-* [Teleport Aid](https://github.com/ArtixAllMighty/Telepads2016/wiki/Teleport-Items)
+* [Teleport Aid](https://github.com/ArtixAllMighty/Telepads2016/wiki/Teleport-Items)  
+* [Admin Tools](https://github.com/ArtixAllMighty/Telepads2016/wiki/Server-Dev-Tools)
