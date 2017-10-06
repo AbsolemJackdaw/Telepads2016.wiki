@@ -26,4 +26,5 @@ The telepads do not show up in a certain order in the gui. They will almost alwa
 
 ## Advanced Telepad mechanics
 If you seek to go over dimensional, read about the [Transmitter Upgrade](https://github.com/ArtixAllMighty/Telepads2016/wiki/Transmitter)  
-If you play with friends in LAN or on a server, find out more about [sharing Telepads](https://github.com/ArtixAllMighty/Telepads2016/wiki/Multiplayer) !
+If you play with friends in LAN or on a server, find out more about [sharing Telepads](https://github.com/ArtixAllMighty/Telepads2016/wiki/Multiplayer) !  
+If you are a server admin and would like to manipulate teleport locations, check out [Admin Tools](https://github.com/ArtixAllMighty/Telepads2016/wiki/Server-Dev-Tools)
