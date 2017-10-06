@@ -11,10 +11,11 @@ Toggle between locations that are defined before hand :
 
 Define your locations in config !  
 
-_# Arguments : [x,y,z,dimension,locationName]  
+Arguments : x/y/z/dimension/locationName  
+
 ### locations can be defined : 
 * exactly ; 100/64/100/0/My Location
-* with margin ; -500#1000/64#128/0#500/-1#1,Location Name
+* with margin ; -500#1000/64#128/0#500/-1#1/Location Name
 * random ; random/random/random/random/LocationNameHere
 * values can be mixed ; -100#5000/random/100/0/yourLocationNameHere_
 
