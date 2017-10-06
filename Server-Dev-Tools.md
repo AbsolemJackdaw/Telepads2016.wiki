@@ -1,7 +1,8 @@
 ## item.telepads.tp_upgrade.name
 
 -Accesible trough the creative inventory or trough the /give command  
--allows for the people with these permissions to transform telepads into predefined one-way-only teleports !  
+-Allows for the people with these permissions to transform telepads into predefined one-way-only teleports !  
+-Toggle with right click between the predefined destinations
 
 ![](https://i.imgur.com/23QYzXh.png)
 
