@@ -43,5 +43,5 @@ Public Telepads will be Shown in Purple
 ![](https://i.imgur.com/1Qrpvk9.png)  
 
 Side Note :   
-___/!\ Public Telepads are Synced when opening the Teleport Interface (gui), for this, any toggle (public or private) made to a telepad will not be immediate. People having their Gui's open can teleport to the pad on the time of the change, must they have their gui open on the moment of the change.    
-___/!\ Due to the nature of syncing the public telepads, owners may lose 'ownership' of (a / the) telepad when toggling it back to private. You can always re-register a telepad by shift right clicking it. Toggle Wisely !   
+___/!\ Public Telepads are Synced when opening the Teleport Interface (gui), for this, any toggle (public or private) made to a telepad will not be immediate. People having their Gui's open can teleport to the pad on the time of the change, must they have their gui open on the moment of the change.___  
+___/!\ Due to the nature of syncing the public telepads, owners may lose 'ownership' of (a / the) telepad when toggling it back to private. You can always re-register a telepad by shift right clicking it. Toggle Wisely !___   
