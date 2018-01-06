@@ -26,3 +26,5 @@ The Telepad will not prompt a gui, and will teleport the player immediately to t
 **Second Upgrade** allows for public telepads to be placed.
 Players stepping onto any telepad will have their entries synced with the public telepads. 
 Players currently in their Teleport Gui will not have changes applied until the next time they step on a telepad and have their gui opened.
+
+More on these in the [Admin Tool](https://github.com/ArtixAllMighty/Telepads2016/wiki/Server-Dev-Tools) Section !
