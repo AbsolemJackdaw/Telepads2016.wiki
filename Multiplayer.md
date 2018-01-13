@@ -14,6 +14,25 @@ Would you wish your friends, or other people, to stop teleporting to a certain t
 Telepads that are powered cannot be accesed, and will be shown with red text if anyone wants to teleport to it.  
 ![guiredtext](http://i.imgur.com/Y6q2DEG.png)
 
+## Friend Whitelist  
+If you're not found of right clicking and have more then 1 friend playing with you, you can always try the Friend Whitelist !  
+The keybind can be found in your settings  
+![](https://i.imgur.com/hLSATh6.png)  
+
+![](https://i.imgur.com/TBQoyaL.png)  
+
+If you have a friend online, you can add their name into the list, either by typing their name, and pressing enter  
+or by typing the /add 'playername'command into the textfield.
+
+you can remove a name in a similar way, just use the /remove 'playername' command  
+or use /clear to wipe the entire list !  
+
+you can then have an option when placing a pad to share that pad with your friends.    
+
+![](https://i.imgur.com/amSqY91.png)  
+  
+  
+  
 ## Moderator Tools  
 Moderators (creative acces) can grab two nifty tools out of the creative inventory :   
   
