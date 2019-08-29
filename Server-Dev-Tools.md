@@ -1,4 +1,6 @@
-## item.telepads.tp_upgrade.name
+## Location cycler  
+  
+previously known as item.telepads.tp_upgrade.name
 
 -Accesible trough the creative inventory or trough the /give command  
 -Allows for the people with these permissions to transform telepads into predefined one-way-only teleports !  
@@ -29,7 +31,10 @@ ___/!\ each entry needs a new line
 make sure to backup and delete éadff--your old config file to enable the new config to take effect___
 
 
-## item.telepads.tp_upgrade_public.name  
+## Public-O-Matic  
+
+previously known as item.telepads.tp_upgrade_public.name  
+
 -Accesible trough the creative inventory or trough the /give command   
 -Allows for the people with these permissions to set up Telepads accessible by everyone on the server !    
 -Toggle with right click  
