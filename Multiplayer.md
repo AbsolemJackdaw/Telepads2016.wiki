@@ -36,8 +36,8 @@ you can then have an option when placing a pad to share that pad with your frien
 ## Moderator Tools  
 Moderators (creative acces) can grab two nifty tools out of the creative inventory :   
   
-![](https://i.imgur.com/L7cYbaY.png)  
-![](https://i.imgur.com/T2QOlfi.png)  
+![](https://i.imgur.com/myitquV.png)  
+![](https://i.imgur.com/lwHwBOV.png)  
 
 **First Upgrade** can cycle trough locations predefined in config. 
 The Telepad will not prompt a gui, and will teleport the player immediately to the defined location. 
