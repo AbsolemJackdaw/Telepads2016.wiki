@@ -1,4 +1,4 @@
-#Removing a Telepad
+# Removing a Telepad
 
 Anyone can remove a telepad.  
 Either by using hands, or a pickaxe.  
