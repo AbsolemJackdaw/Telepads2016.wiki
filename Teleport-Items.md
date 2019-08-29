@@ -6,7 +6,7 @@
 
 Ender beads are crafted in an Anvil. It costs 3 experience levels to make 3 beads with 2 ender pearls.  
 
-![](http://i.imgur.com/JWRHNfU.png)  
+![](https://i.imgur.com/mwSBAeF.png)  
 
 Using an Ender Bead will teleport you *randomly* to any of your own telepads, if you have any, and they aren't powered by redstone. 
 It will consume one bead. They are stackable by 16.
