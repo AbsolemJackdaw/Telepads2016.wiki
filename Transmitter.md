@@ -3,7 +3,7 @@
 Transmitters allow you to teleport over dimensions.
 
 Craft it as followed :  
-![crafttransmitter](http://i.imgur.com/uIxOODG.png)  
+![crafttransmitter](https://i.imgur.com/wwtPYGY.png)  
 
 and proceed to place it in your telepad !  
 ![telepadwithtransmitter](http://i.imgur.com/kjUtn04.png)  
