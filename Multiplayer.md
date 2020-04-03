@@ -1,9 +1,9 @@
 # Multiplayer Tips
 
 ## Powering Pads
-When playing with multiple people, you can register telepads by shift right clicking them with an empty hand.
+When playing with multiple people, you can register or unregister telepads by shift right clicking the pad with an empty hand.
 If you have already registered said telepad, it will notify you.  
-![](http://i.imgur.com/CVJzX4z.png)  
+![](https://i.imgur.com/yEmlrh9.png)  
 
 
 Would you wish your friends, or other people, to stop teleporting to a certain telepad, you can craft a Toggler Upgrade  
@@ -12,17 +12,18 @@ Would you wish your friends, or other people, to stop teleporting to a certain t
 ![active](http://i.imgur.com/NDgWs6F.png)  
 
 Telepads that are powered cannot be accesed, and will be shown with red text if anyone wants to teleport to it.  
-![guiredtext](http://i.imgur.com/Y6q2DEG.png)
+![guiredtext](https://i.imgur.com/CpXqKEz.png)
 
 ## Friend Whitelist  
 If you're not found of right clicking and have more then 1 friend playing with you, you can always try the Friend Whitelist !  
 The keybind can be found in your settings  
-![](https://i.imgur.com/hLSATh6.png)  
+![](https://i.imgur.com/9ynwHC0.png)  
 
-![](https://i.imgur.com/TBQoyaL.png)  
+![](https://i.imgur.com/oCbLNY3.png)  
 
-If you have a friend online, you can add their name into the list, either by typing their name, and pressing enter  
-or by typing the /add 'playername'command into the textfield.
+If you have a friend online, you can add their name into the list by typing "add friendname".  
+Aid has been incorporated into the GUI so you never forget what to do ! (bottom text)  
+The maximum number of friends you can add and share directly with is 9
 
 you can remove a name in a similar way, just use the /remove 'playername' command  
 or use /clear to wipe the entire list !  
