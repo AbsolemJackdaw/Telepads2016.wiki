@@ -11,7 +11,7 @@ _it even has an [animation](http://i.imgur.com/LoJU9Bi.gifv)!_
 
 If you then have placed pads in other dimensions, you will be able to adjust the channel in the top right corner and see what pads are available in that dimension.  
 Telepads that have a Transmitter Upgrade will show up in green text.  
-![netherwithtransmitter](http://i.imgur.com/jB9cFNk.png)  
+![netherwithtransmitter](https://i.imgur.com/ER6RoNL.png)  
 
 
 ## Telepads Multiplayer
