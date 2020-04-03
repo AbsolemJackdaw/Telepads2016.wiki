@@ -16,14 +16,10 @@ _(dyes can be removed by using a bucket of water on the pad)_
 ![colorme](http://i.imgur.com/p1BAf3T.png)  
 
 If you then proceed to stand on the telepad, an interface will appear shortly after.  
-![interface](http://i.imgur.com/ZSTaxJd.png)  
+![interface](https://i.imgur.com/AfB9gJQ.png)  
 
 You'll have to place down multiple pads to go about in your world.  
-![multiplepads](http://i.imgur.com/N4VFwkq.png)
-
-~~_Sad Disclaimer  
-The telepads do not show up in a certain order in the gui. They will almost always be in a random order. I'm currently looking for a solution to this problem._~~
-Fixed since 1.1.0.7 !!
+![multiplepads](https://i.imgur.com/QsGyvIs.png)
 
 ## Advanced Telepad mechanics
 If you seek to go over dimensional, read about the [Transmitter Upgrade](https://github.com/ArtixAllMighty/Telepads2016/wiki/Transmitter)  
