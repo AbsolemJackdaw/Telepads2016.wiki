@@ -1,4 +1,6 @@
 # All about Telepads
+Official mod page is 
+https://www.curseforge.com/minecraft/mc-mods/telepad
 
 The only way of getting a Telepad is by crafting it :  
 
