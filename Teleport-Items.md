@@ -32,10 +32,3 @@ This was added because I'm lazy myself, and would have loved to rejoin my telepa
 
 These items are open to suggestions and balance. post an issue in the issue tracker titles appropriatly 'suggestion for bead items'. 
 
-##
-
-### ~~Since 1.12 - 1.0.2.3 these Items can be deactivated in the config file (the necklace recipe can be deleted. it's a json file located in the .jar file somwehre in ressources, recipe folder)~~  
-
-### Both item's usage can be deactivated in config, but are still craftable.  
-### Beads can equally be disabled from being created in the anvil.  
-### If you want to disable the creation of ender necklace's , you will have to remove the crafting recipe .json from the jar.  
